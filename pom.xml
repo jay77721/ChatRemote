@@ -17,6 +17,15 @@
     <!-- 项目URL -->
     <url>http://www.example.com/ChatRemote</url>
 
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/license/mit</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
     <!-- 构建配置 -->
     <properties>
         <maven.compiler.source>1.8</maven.compiler.source>

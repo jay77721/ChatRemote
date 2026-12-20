@@ -114,3 +114,7 @@ java -cp target/ChatRemote-1.0-SNAPSHOT.jar App.java
 - 邮箱：xu2835024653@gmail.com
 
 ---
+
+## 许可证
+
+本项目有权授权的原创代码和文档采用 [MIT 许可证](./LICENSE)。第三方代码、引用资料、数据及其原有许可和版权声明不受影响。
